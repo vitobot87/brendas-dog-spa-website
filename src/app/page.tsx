@@ -179,28 +179,28 @@ export default function Home() {
                   alt="Groomed dog"
                   width={300}
                   height={300}
-                  className="rounded-lg shadow-lg object-cover w-full h-48"
+                  className="rounded-lg shadow-lg object-cover w-full aspect-square"
                 />
                 <Image
                   src={`${basePath}/gallery/dog_5.jpg`}
                   alt="Groomed dog"
                   width={300}
                   height={300}
-                  className="rounded-lg shadow-lg object-cover w-full h-48 mt-8"
+                  className="rounded-lg shadow-lg object-cover w-full aspect-square"
                 />
                 <Image
                   src={`${basePath}/gallery/dog_9.jpg`}
                   alt="Groomed dog"
                   width={300}
                   height={300}
-                  className="rounded-lg shadow-lg object-cover w-full h-48"
+                  className="rounded-lg shadow-lg object-cover w-full aspect-square"
                 />
                 <Image
                   src={`${basePath}/gallery/dog_13.jpg`}
                   alt="Groomed dog"
                   width={300}
                   height={300}
-                  className="rounded-lg shadow-lg object-cover w-full h-48 mt-8"
+                  className="rounded-lg shadow-lg object-cover w-full aspect-square"
                 />
               </div>
             </div>
