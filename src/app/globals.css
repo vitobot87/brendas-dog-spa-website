@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-nunito);
+  --color-teal-500: #4ECDC4;
+  --color-teal-600: #3DB9B0;
+  --color-teal-700: #2FA59C;
+  --color-cream-50: #FFF8E7;
+  --color-cream-100: #FFF3D9;
+  --color-coral-400: #FF6B6B;
+  --color-coral-500: #FF5252;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans), sans-serif;
+}
